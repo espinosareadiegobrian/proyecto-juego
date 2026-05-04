@@ -55,7 +55,7 @@ export default class Collider {
     }
 
     winGame() {
-        const videoURL = "https://youtu.be/flw-YND5NGw?si=Qd7kfRRfsaZEIR9W";
+        const videoURL = "https://youtu.be/flw-YND5NGw?si=NRMUrxERZrU3ZnWj";
 
         setTimeout(() => {
             window.location.href = videoURL;
